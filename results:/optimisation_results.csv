@@ -1,0 +1,9 @@
+model,version,size_MB,cpu_ms_median,cpu_ms_p95,cpu_fps,test_mAP50,test_mAP50-95,test_recall
+Baseline n640,PyTorch FP32,5.5,54.5,66.5,18.4,,,
+Baseline n640,ONNX FP32,10.7,58.3,61.0,17.2,,,
+Baseline n640,OpenVINO FP32,10.8,48.9,50.9,20.5,,,
+Baseline n640,OpenVINO INT8,3.4,41.0,48.9,24.4,,,
+Run B n1280,PyTorch FP32,5.6,154.0,225.5,6.5,0.383,0.221,0.405
+Run B n1280,ONNX FP32,11.2,234.4,241.5,4.3,0.383,0.221,0.404
+Run B n1280,OpenVINO FP32,11.1,185.3,192.2,5.4,0.383,0.221,0.404
+Run B n1280,OpenVINO INT8,3.7,147.7,153.6,6.8,0.382,0.220,0.409
