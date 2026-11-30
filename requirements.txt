@@ -1,0 +1,8 @@
+ultralytics==8.4.216
+pandas
+matplotlib
+openvino
+nncf
+onnx
+onnxslim
+onnxruntime
